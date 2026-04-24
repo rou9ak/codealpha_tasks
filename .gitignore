@@ -1,0 +1,17 @@
+# Python local environment
+.venv/
+venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data & Outputs
+
+confusion_matrix.png
+
+# System files
+.DS_Store
+Thumbs.db
